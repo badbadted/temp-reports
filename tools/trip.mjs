@@ -100,11 +100,18 @@ export function kindOf(it) {
   return 'sight';
 }
 
+// 說明裡的「｜」拆成一行一點（手機上一長串很難讀）；沒有「｜」的照原樣
+function renderSub(sub) {
+  const parts = String(sub).split('｜').map(p => p.trim()).filter(Boolean);
+  if (parts.length < 2) return `<span class="sub">${esc(sub)}</span>`;
+  return `<span class="sub">${parts.map(p => `<span class="sl">${esc(p)}</span>`).join('')}</span>`;
+}
+
 function renderItem(it) {
   const k = kindOf(it);
   const what = (it.title !== undefined ? `<strong>${esc(it.title)}</strong>` : '')
     + esc(it.text || '')
-    + (it.sub !== undefined ? `<span class="sub">${esc(it.sub)}</span>` : '');
+    + (it.sub !== undefined ? renderSub(it.sub) : '');
   // 類別標籤由模板 CSS 依 class 畫出（::before），複製行程文字時不會多出標籤
   return `        <li class="k-${k}"><span class="when">${esc(it.when)}</span><span class="what">${what}</span></li>`;
 }

@@ -75,7 +75,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 .badge-tbc {
   display: inline-block; vertical-align: 0.15em; margin-left: 0.3rem;
   padding: 0.05rem 0.5rem; border-radius: 20px;
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
   background: var(--gold-bg); color: var(--gold); border: 1px solid #e5c87e;
 }
 
@@ -113,7 +113,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 .plan li[class^="k-"] .what { border-left: 3px solid var(--k); padding-left: 0.55rem; }
 .plan li[class^="k-"] .what::before {
   display: inline-block; margin-right: 0.4rem; padding: 0 0.4rem;
-  border-radius: 5px; font-size: 0.7rem; font-weight: 700; line-height: 1.5;
+  border-radius: 5px; font-size: 0.75rem; font-weight: 700; line-height: 1.5;
   vertical-align: 0.08em; white-space: nowrap;
   color: var(--k-t); background: var(--k-bg);
 }
@@ -144,7 +144,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 }
 .cmts .c-no {
   position: absolute; left: 0.6rem; top: 0.5rem;
-  min-width: 1rem; font-size: 0.72rem; font-weight: 700; color: var(--t2); text-align: center;
+  min-width: 1rem; font-size: 0.75rem; font-weight: 700; color: var(--t2); text-align: center;
 }
 .cmts .c-by { font-weight: 700; margin-right: 0.45rem; }
 .cmts .c-at { font-size: 0.75rem; color: var(--t2); }
@@ -195,13 +195,13 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
   font-size: 0.84rem; border-top: 4px solid;
 }
 .accom-card .who {
-  display: inline-block; font-size: 0.74rem; font-weight: 700;
+  display: inline-block; font-size: 0.75rem; font-weight: 700;
   padding: 0.12rem 0.55rem; border-radius: 10px; margin-bottom: 0.3rem;
 }
 .accom-card h5 { font-size: 0.92rem; font-weight: 900; }
 .accom-card .sub { font-size: 0.78rem; color: var(--t2); margin-bottom: 0.3rem; }
 .accom-card .hl {
-  display: inline-block; font-size: 0.72rem; padding: 0.1rem 0.45rem;
+  display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.45rem;
   border-radius: 5px; background: #f4f1ec; color: var(--t2); margin: 0 0.15rem 0.2rem 0;
 }
 .accom-card.pink { border-top-color: #e88a9c; }
@@ -241,7 +241,7 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
   -webkit-tap-highlight-color: transparent;
 }
 .trip-switch .sw-t { font-size: 0.92rem; font-weight: 700; }
-.trip-switch .sw-s { font-size: 0.74rem; color: var(--t2); }
+.trip-switch .sw-s { font-size: 0.75rem; color: var(--t2); }
 .trip-switch a.on, .trip-switch a.on .sw-s { color: var(--green); }
 .trip-switch a.on { background: var(--green-bg); border-color: var(--green); }
 @media print { .trip-switch { display: none; } }
@@ -266,8 +266,8 @@ html.tabs:not(.all-days) .day-card:not(.on) { display: none; }
   -webkit-tap-highlight-color: transparent;
 }
 .day-tab .d { display: block; font-size: 0.95rem; font-weight: 900; }
-.day-tab .w { display: block; font-size: 0.7rem; color: var(--t2); white-space: nowrap; }
-.day-tab .p { display: block; max-width: 6.5rem; margin-top: 0.1rem; font-size: 0.72rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.day-tab .w { display: block; font-size: 0.75rem; color: var(--t2); white-space: nowrap; }
+.day-tab .p { display: block; max-width: 6.5rem; margin-top: 0.1rem; font-size: 0.75rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .day-tab.c-fly { border-top-color: var(--gold); }
 .day-tab.c-tokyo { border-top-color: var(--red); }
 .day-tab.c-ski { border-top-color: var(--green); }
@@ -303,6 +303,57 @@ footer {
   text-align: center; padding: 1.5rem 1rem; color: var(--t2); font-size: 0.8rem;
   border-top: 1px solid var(--line); margin-top: 2rem;
 }
+/* ===== 各種螢幕寬度 RWD-BEGIN：兩個模板這段要一樣（測試會比對）；除了「｜」拆行，其餘只影響螢幕、不影響列印 ===== */
+.plan .sub .sl { display: block; position: relative; padding-left: 0.75em; }
+.plan .sub .sl::before {
+  content: ""; position: absolute; left: 0; top: 0.75em; width: 4px; height: 4px;
+  border-radius: 50%; background: var(--t2);
+}
+@media screen {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .what, .d-place, .accom-note { overflow-wrap: anywhere; }
+  .d-place, header h1, header .meta, header .date { text-wrap: balance; }
+  html.tabs:not(.all-days) .days > .section-h { display: none; }
+  html.tabs:not(.all-days) .days { margin-top: 0.8rem; }
+  details.more summary, .links-grid a { display: flex; align-items: center; min-height: 2.75rem; }
+  details.more summary::before { margin-right: 0.35rem; }
+  .accom-card .sub a, details.more .inner a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+}
+/* 一般手機 */
+@media screen and (max-width: 480px) {
+  header { padding: 1rem 1rem 0.8rem; }
+  /* 時間放到內容上面，文字用滿整個寬度；限分頁模式，小帥截圖（430 寬、沒有分頁）維持原樣 */
+  html.tabs .plan li[class^="k-"] { flex-direction: column; align-items: stretch; gap: 0.1rem; padding: 0.45rem 0; }
+  html.tabs .plan .when { width: auto; text-align: left; }
+  html.tabs .day-body { padding-left: 1.1rem; }
+}
+@media screen and (max-width: 400px) {
+  header h1 { font-size: 1.3rem; }
+}
+/* 平板、電腦：時間欄寬一點，06:20–06:35 不折行 */
+@media screen and (min-width: 600px) {
+  .plan .when { width: 5.4rem; white-space: nowrap; }
+}
+/* 電腦：內容放寬，日期籤平均分滿一排 */
+@media screen and (min-width: 900px) {
+  .container { max-width: 880px; }
+  .day-tab { flex: 1 1 0; min-width: 0; padding-left: 0.25rem; padding-right: 0.25rem; }
+  .day-tab .p { max-width: none; white-space: normal; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+}
+/* 手機橫放：頁首與日期籤壓矮 */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  header { padding: 0.5rem 1rem; }
+  header h1 { font-size: 1.2rem; }
+  .trip-switch { margin-top: 0.5rem; }
+  .trip-switch a { min-height: 2.75rem; padding: 0.2rem 0.4rem; flex-direction: row; align-items: center; gap: 0.5rem; }
+  .day-tabs { margin: 0.4rem -1rem; padding: 0.25rem 1rem; }
+  .day-tab { min-height: 2.5rem; padding: 0.2rem 0.55rem; }
+  .day-tab .p { display: none; }
+  .day-tab .d, .day-tab .w { display: inline; }
+  .day-tab .w { margin-left: 0.35rem; }
+  html.tabs .day-card { scroll-margin-top: 3.5rem; }
+}
+/* RWD-END */
 </style>
 </head>
 <body>
@@ -403,15 +454,15 @@ footer {
     <div class="day-body">
       <ul class="plan">
         <li class="k-sight"><span class="when">全天</span><span class="what"><strong>淇跟香港朋友 富士山一日遊</strong><span class="sub">淇和香港朋友另外行動</span></span></li>
-        <li class="k-move"><span class="when">上午</span><span class="what"><strong>剩餘成員抵達</strong><span class="sub">恩爸 07:00 長榮（11:25 到）／ 恩+媽・妞 08:00 華航（12:20 到）／ 多家 13:05 華航（17:25 到）｜直接到淺草或晴空塔會合，看下面「機場直接會合」</span></span></li>
-        <li class="k-move"><span class="when">9:15</span><span class="what"><strong>錦糸町飯店 → 秋葉原</strong><span class="sub">約 20 分鐘｜先走 5～7 分鐘到 JR 錦糸町站會合，中央・總武線各停（往御茶之水・新宿方向）3 站直達，車程約 6 分鐘｜通勤尖峰尾巴，車上可能還擠</span></span></li>
-        <li class="k-sight"><span class="when">~9:35</span><span class="what"><strong>秋葉原逛街：先逛 Yodobashi Akiba</strong><span class="sub">9:30 開，玩具、寶可夢卡牌在 6 樓｜再去 Radio 會館、Animate、扭蛋會館（10:00 開），Mandarake 12:00 才開｜12:00 後到 Radio 會館 5 樓找 400% 熊、寶可夢卡</span></span></li>
-        <li class="k-move"><span class="when">14:15</span><span class="what"><strong>秋葉原 → 淺草和服店</strong><span class="sub">約 2.6 公里｜首選分乘計程車約 10 分鐘，14:15～14:20 上車，一台最多 4 人，推車要收起來｜備案電車抓 20～25 分鐘</span></span></li>
+        <li class="k-move"><span class="when">上午</span><span class="what"><strong>剩餘成員抵達</strong><span class="sub"><span class="sl">恩爸 07:00 長榮（11:25 到）／ 恩+媽・妞 08:00 華航（12:20 到）／ 多家 13:05 華航（17:25 到）</span><span class="sl">直接到淺草或晴空塔會合，看下面「機場直接會合」</span></span></span></li>
+        <li class="k-move"><span class="when">9:15</span><span class="what"><strong>錦糸町飯店 → 秋葉原</strong><span class="sub"><span class="sl">約 20 分鐘</span><span class="sl">先走 5～7 分鐘到 JR 錦糸町站會合，中央・總武線各停（往御茶之水・新宿方向）3 站直達，車程約 6 分鐘</span><span class="sl">通勤尖峰尾巴，車上可能還擠</span></span></span></li>
+        <li class="k-sight"><span class="when">~9:35</span><span class="what"><strong>秋葉原逛街：先逛 Yodobashi Akiba</strong><span class="sub"><span class="sl">9:30 開，玩具、寶可夢卡牌在 6 樓</span><span class="sl">再去 Radio 會館、Animate、扭蛋會館（10:00 開），Mandarake 12:00 才開</span><span class="sl">12:00 後到 Radio 會館 5 樓找 400% 熊、寶可夢卡</span></span></span></li>
+        <li class="k-move"><span class="when">14:15</span><span class="what"><strong>秋葉原 → 淺草和服店</strong><span class="sub"><span class="sl">約 2.6 公里</span><span class="sl">首選分乘計程車約 10 分鐘，14:15～14:20 上車，一台最多 4 人，推車要收起來</span><span class="sl">備案電車抓 20～25 分鐘</span></span></span></li>
         <li class="k-sight"><span class="when">15:00</span><span class="what"><strong>淺草和服體驗</strong></span></li>
         <li class="k-move"><span class="when">還和服後</span><span class="what"><strong>淺草 → 晴空塔</strong><span class="sub">都營淺草線 2 站到「押上（晴空塔前）」，約 4 分鐘；或東武晴空塔線 1 站到「東京晴空塔站」</span></span></li>
         <li class="k-sight"><span class="when">先買</span><span class="what"><strong>MEDICOM TOY 直營店（400% 熊）＋寶可夢中心</strong><span class="sub">都在 Solamachi 東區 4 樓，10:00–21:00，比市集早關，先買再逛市集</span></span></li>
-        <li class="k-sight"><span class="when">晚上</span><span class="what"><strong>晴空塔聖誕市集</strong><span class="sub">4 樓 Sky Arena，戶外會場，要帶防寒、防雨｜11:00～22:00，21:00 最後點餐｜12/25 是今年最後一天</span></span></li>
-        <li class="k-move"><span class="when">結束後</span><span class="what"><strong>押上 → 錦糸町飯店</strong><span class="sub">半藏門線（往澀谷方向）1 站、約 2 分鐘，錦糸町走 1 號出口（有電梯），步行 5～10 分鐘｜隔天一早要去神樂，別待到收攤</span></span></li>
+        <li class="k-sight"><span class="when">晚上</span><span class="what"><strong>晴空塔聖誕市集</strong><span class="sub"><span class="sl">4 樓 Sky Arena，戶外會場，要帶防寒、防雨</span><span class="sl">11:00～22:00，21:00 最後點餐</span><span class="sl">12/25 是今年最後一天</span></span></span></li>
+        <li class="k-move"><span class="when">結束後</span><span class="what"><strong>押上 → 錦糸町飯店</strong><span class="sub"><span class="sl">半藏門線（往澀谷方向）1 站、約 2 分鐘，錦糸町走 1 號出口（有電梯），步行 5～10 分鐘</span><span class="sl">隔天一早要去神樂，別待到收攤</span></span></span></li>
       </ul>
       <details class="more">
         <summary>機場直接會合（當天抵達的人）</summary>
@@ -463,18 +514,18 @@ footer {
         <li class="k-move"><span class="when">06:20–06:35</span><span class="what"><strong>錦糸町 → 東京站</strong><span class="sub">JR 總武線快速直達，刷東京廣域周遊券進站</span></span></li>
         <li class="k-move"><span class="when">07:04–08:10</span><span class="what"><strong>東京 → 越後湯澤</strong><span class="sub">上越新幹線指定席（東京廣域周遊券）</span></span></li>
         <li class="k-prep"><span class="when">08:10–09:00</span><span class="what"><strong>櫻雪具出租 租借雪具與著裝</strong>（10 大 8 小）<span class="sub">領裝備換裝、寄放背包；完成一組先分批往東口移動</span></span></li>
-        <li class="k-move"><span class="when">09:10–09:28</span><span class="what"><strong>越後湯澤站東口 → 神樂三俣站</strong><span class="sub">急行巴士（湯澤～神樂～苗場線），另刷西瓜卡或付現｜備案：分批搭計程車約 15 分鐘</span></span></li>
+        <li class="k-move"><span class="when">09:10–09:28</span><span class="what"><strong>越後湯澤站東口 → 神樂三俣站</strong><span class="sub"><span class="sl">急行巴士（湯澤～神樂～苗場線），另刷西瓜卡或付現</span><span class="sl">備案：分批搭計程車約 15 分鐘</span></span></span></li>
         <li class="k-move"><span class="when">09:30–09:50</span><span class="what"><strong>搭三俣纜車上山</strong><span class="sub">購票／兌換纜車票，上山到神樂滑雪場集合</span></span></li>
         <li class="k-ski"><span class="when">10:00–16:00</span><span class="what"><strong>神樂滑雪場 滑雪課程</strong>（請教練）<span class="sub">10 大 8 小</span></span></li>
         <li class="k-move"><span class="when">15:40–16:00</span><span class="what"><strong>提前收操、搭纜車下山</strong><span class="sub">15:40 滑回三俣纜車站下山，避開整點排隊人潮</span></span></li>
         <li class="k-move"><span class="when">16:34–16:55</span><span class="what"><strong>かぐら三俣 → 越後湯澤站</strong><span class="sub">回程急行巴士，到越後湯澤站東口</span></span></li>
         <li class="k-prep"><span class="when">16:55–17:35</span><span class="what"><strong>歸還雪具、領行李、買晚餐</strong><span class="sub">回櫻雪具出租還裝備、領寄放行李，順便在站內買便當</span></span></li>
-        <li class="k-move"><span class="when">17:41–19:00</span><span class="what"><strong>越後湯澤 → 東京</strong>（主力劃位班次）<span class="sub">上越新幹線｜提早還完裝備可在發車前免費改搭 17:16；錯過指定席就憑周遊券改搭後續班次自由席</span></span></li>
+        <li class="k-move"><span class="when">17:41–19:00</span><span class="what"><strong>越後湯澤 → 東京</strong>（主力劃位班次）<span class="sub"><span class="sl">上越新幹線</span><span class="sl">提早還完裝備可在發車前免費改搭 17:16；錯過指定席就憑周遊券改搭後續班次自由席</span></span></span></li>
         <li class="k-move"><span class="when">19:10–19:25</span><span class="what"><strong>東京站 → 新宿站</strong><span class="sub">站內轉乘 JR 中央線快速，刷周遊券免出站</span></span></li>
-        <li class="k-prep"><span class="when">19:25</span><span class="what"><strong>新宿西口地下置物櫃 寄放背包</strong><span class="sub">JR 新宿站 B1F 西口檢票口外（往大江戶線／西口地下連絡道），就在往都廳的地下道入口旁，看完原路回來拿｜18 人的隨身包集中放 2～3 個 L 櫃，可先上 JR Multi-Ecube 網站查西口／中央西口空位</span></span></li>
+        <li class="k-prep"><span class="when">19:25</span><span class="what"><strong>新宿西口地下置物櫃 寄放背包</strong><span class="sub"><span class="sl">JR 新宿站 B1F 西口檢票口外（往大江戶線／西口地下連絡道），就在往都廳的地下道入口旁，看完原路回來拿</span><span class="sl">18 人的隨身包集中放 2～3 個 L 櫃，可先上 JR Multi-Ecube 網站查西口／中央西口空位</span></span></span></li>
         <li class="k-move"><span class="when">19:25–19:40</span><span class="what"><strong>新宿西口 → 東京都廳舍都民廣場</strong><span class="sub">走新宿西口地下連絡道，步行約 10–12 分鐘</span></span></li>
-        <li class="k-sight"><span class="when">20:00–20:15</span><span class="what"><strong>「TOKYO Night & Light」光雕秀</strong><span class="sub">免費免預約｜晚間場次 19:30／20:00／20:30／21:30，每場約 15 分鐘</span></span></li>
-        <li class="k-move"><span class="when">20:30–21:05</span><span class="what"><strong>新宿 → 錦糸町</strong>（晚餐／回飯店）<span class="sub">JR 中央・總武線各站停車直達｜18 人晚餐備案（建議預約 21:00）：燒肉的和民 錦糸町南口站前店（可拆 3–4 桌）／すし土風炉 錦糸町站前廣場大廈店（和室包廂）</span></span></li>
+        <li class="k-sight"><span class="when">20:00–20:15</span><span class="what"><strong>「TOKYO Night & Light」光雕秀</strong><span class="sub"><span class="sl">免費免預約</span><span class="sl">晚間場次 19:30／20:00／20:30／21:30，每場約 15 分鐘</span></span></span></li>
+        <li class="k-move"><span class="when">20:30–21:05</span><span class="what"><strong>新宿 → 錦糸町</strong>（晚餐／回飯店）<span class="sub"><span class="sl">JR 中央・總武線各站停車直達</span><span class="sl">18 人晚餐備案（建議預約 21:00）：燒肉的和民 錦糸町南口站前店（可拆 3–4 桌）／すし土風炉 錦糸町站前廣場大廈店（和室包廂）</span></span></span></li>
       </ul>
       <details class="more">
         <summary>神樂接駁巴士時刻表（12/26 週六適用「土・休日型」）</summary>
@@ -534,11 +585,11 @@ footer {
     <div class="day-body">
       <ul class="plan">
         <li class="k-move"><span class="when">07:05–07:20</span><span class="what"><strong>錦糸町 → 東京站</strong><span class="sub">JR 總武線快速直達，刷東京廣域周遊券進站</span></span></li>
-        <li class="k-move"><span class="when">07:48–09:05</span><span class="what"><strong>東京 → 越後湯澤</strong><span class="sub">上越新幹線指定席（東京廣域周遊券）｜約 09:00 抵達，依 Ekinet 實際班次為準</span></span></li>
-        <li class="k-prep"><span class="when">09:05–09:45</span><span class="what"><strong>櫻雪具 領裝備與著裝</strong>（12 大 10 小）<span class="sub">淇媽朋友一家這天加入｜依預約時段領雪衣、雪靴、雪板並換裝、寄放背包；完成一組先分批往東口移動</span></span></li>
-        <li class="k-move"><span class="when">09:45–10:15</span><span class="what"><strong>越後湯澤站東口 → 石打丸山中央口</strong><span class="sub">石打丸山免費接駁巴士約 10 分鐘（22 人帶雪具建議分批，或分批搭計程車）｜到了買纜車票／1 日券（持券玩雪樂園免費，無券 ¥1,000）；Skids Camp 這時報到</span></span></li>
+        <li class="k-move"><span class="when">07:48–09:05</span><span class="what"><strong>東京 → 越後湯澤</strong><span class="sub"><span class="sl">上越新幹線指定席（東京廣域周遊券）</span><span class="sl">約 09:00 抵達，依 Ekinet 實際班次為準</span></span></span></li>
+        <li class="k-prep"><span class="when">09:05–09:45</span><span class="what"><strong>櫻雪具 領裝備與著裝</strong>（12 大 10 小）<span class="sub"><span class="sl">淇媽朋友一家這天加入</span><span class="sl">依預約時段領雪衣、雪靴、雪板並換裝、寄放背包；完成一組先分批往東口移動</span></span></span></li>
+        <li class="k-move"><span class="when">09:45–10:15</span><span class="what"><strong>越後湯澤站東口 → 石打丸山中央口</strong><span class="sub"><span class="sl">石打丸山免費接駁巴士約 10 分鐘（22 人帶雪具建議分批，或分批搭計程車）</span><span class="sl">到了買纜車票／1 日券（持券玩雪樂園免費，無券 ¥1,000）；Skids Camp 這時報到</span></span></span></li>
         <li class="k-ski"><span class="when">10:15–13:00</span><span class="what"><strong>初學零經驗組</strong>：中央口山麓初學者魔毯區<span class="sub">免搭吊椅，練穿脫板、落葉飄與煞車</span></span></li>
-        <li class="k-ski"><span class="when">10:15–13:00</span><span class="what"><strong>進階新手組</strong>：Sunrise Express 上山腰<span class="sub">箱型車廂可直接拿板進去，不怕下吊椅摔倒｜滑超寬綠線（銀座雪道下段／中央家庭雪道）回中央口，認「中央口」指標不會迷路</span></span></li>
+        <li class="k-ski"><span class="when">10:15–13:00</span><span class="what"><strong>進階新手組</strong>：Sunrise Express 上山腰<span class="sub"><span class="sl">箱型車廂可直接拿板進去，不怕下吊椅摔倒</span><span class="sl">滑超寬綠線（銀座雪道下段／中央家庭雪道）回中央口，認「中央口」指標不會迷路</span></span></span></li>
         <li class="k-ski"><span class="when">10:15–13:00</span><span class="what"><strong>幼童組</strong>：山麓玩雪樂園<span class="sub">10:00 開放，電動魔毯、雪橇、海綿遊具</span></span></li>
         <li class="k-move"><span class="when">13:00–13:30</span><span class="what"><strong>山麓集合 → 纜車上山腰報到</strong>（以預約 14:00 場次為例）<span class="sub">13:00 前在中央口集合（預約前 60 分鐘）→ 13:15 搭 Sunrise Express（約 7 分鐘）→ 13:30 前到 The Veranda 受付報到，在咖啡廳點餐外帶（禁帶外食）</span></span></li>
         <li class="k-food"><span class="when">14:00–15:00</span><span class="what"><strong>圓頂帳篷午茶</strong>（共 3 棟，60 分鐘）<span class="sub">透明暖帳裡吃鬆餅、咖哩、炸物、熱飲，看雪景休息</span></span></li>
@@ -546,9 +597,9 @@ footer {
         <li class="k-move"><span class="when">15:45–16:15</span><span class="what"><strong>搭纜車下山 → 中央口集合</strong><span class="sub">16:00 前回到山麓中央口</span></span></li>
         <li class="k-move"><span class="when">16:15–16:40</span><span class="what"><strong>石打丸山中央口 → 越後湯澤站</strong><span class="sub">免費接駁巴士；客滿或帶雪具不便就分批搭計程車（約 10 分鐘）</span></span></li>
         <li class="k-prep"><span class="when">16:40–17:25</span><span class="what"><strong>歸還雪具、領行李、買便當</strong><span class="sub">回櫻雪具還裝備、換回一般鞋、領寄放行李，順便在站內買駅弁帶上新幹線</span></span></li>
-        <li class="k-move"><span class="when">17:41–19:00</span><span class="what"><strong>越後湯澤 → 東京</strong>（主力劃位班次）<span class="sub">上越新幹線，車上先吃便當墊肚子｜提早還完裝備可在發車前免費改搭 17:16</span></span></li>
+        <li class="k-move"><span class="when">17:41–19:00</span><span class="what"><strong>越後湯澤 → 東京</strong>（主力劃位班次）<span class="sub"><span class="sl">上越新幹線，車上先吃便當墊肚子</span><span class="sl">提早還完裝備可在發車前免費改搭 17:16</span></span></span></li>
         <li class="k-move"><span class="when">19:10–19:45</span><span class="what"><strong>東京站 → 橫濱站 → 日本大通／馬車道站</strong><span class="sub">站內轉 JR 上野東京線（東海道線）或橫須賀線到橫濱（周遊券，約 25–30 分鐘）→ 轉港未來線（刷西瓜卡，約 5 分鐘）</span></span></li>
-        <li class="k-sight"><span class="when">19:50–20:45</span><span class="what"><strong>橫濱 YORUNOYO 燈光藝術秀</strong><span class="sub">免費入場（17:00～21:05）｜主會場在新港中央廣場／象鼻公園，每半小時有全城燈光音樂連動秀（20:00、20:30）</span></span></li>
+        <li class="k-sight"><span class="when">19:50–20:45</span><span class="what"><strong>橫濱 YORUNOYO 燈光藝術秀</strong><span class="sub"><span class="sl">免費入場（17:00～21:05）</span><span class="sl">主會場在新港中央廣場／象鼻公園，每半小時有全城燈光音樂連動秀（20:00、20:30）</span></span></span></li>
         <li class="k-food"><span class="when">20:45–21:45</span><span class="what"><strong>晚餐方案 A：會場旁先吃</strong><span class="sub">紅磚倉庫 2 號館 1F 美食街（拉麵、蛋包飯、漢堡排，21:00 前點餐）或 3F Chano-ma（和室床墊包廂，適合帶小孩）</span></span></li>
         <li class="k-food"><span class="when">20:45–21:45</span><span class="what"><strong>晚餐方案 B：回錦糸町吃</strong><span class="sub">港未來線回橫濱（西瓜卡）→ JR 橫須賀線・總武線快速直達錦糸町（周遊券，約 40 分鐘）→ 站前薩莉亞或 Gusto（開到深夜，4–6 人卡座好拆桌）</span></span></li>
       </ul>

@@ -266,6 +266,17 @@ test('行程切換鈕：跳脫、不合法連結擋下、沒有 switch 就不輸
   assert.ok(!html.includes('<nav class="trip-switch"') && !html.includes('TRIP-SWITCH'));
 });
 
+test('各種螢幕寬度：兩個模板的 RWD 區塊一致；說明的「｜」拆行且照樣跳脫', () => {
+  const block = (x) => /RWD-BEGIN[\s\S]*?RWD-END/.exec(lf(x))?.[0];
+  assert.ok(block(tpl));
+  assert.equal(block(tpl), block(baseTpl));
+  const t = load();
+  t.days[1].items = [{ when: '', title: 'a', sub: '一｜<b>二｜' }, { when: '', title: 'b', sub: '只有一段' }];
+  const html = render(t, tpl);
+  assert.ok(html.includes('<span class="sub"><span class="sl">一</span><span class="sl">&lt;b&gt;二</span></span>'));
+  assert.ok(html.includes('<span class="sub">只有一段</span>'));
+});
+
 const AT = '2026-11-26 14:05';
 const addC = (day, text, by = '葶', at = AT) => ({ op: 'add_comment', day, text, by, at });
 

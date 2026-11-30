@@ -75,7 +75,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 .badge-tbc {
   display: inline-block; vertical-align: 0.15em; margin-left: 0.3rem;
   padding: 0.05rem 0.5rem; border-radius: 20px;
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
   background: var(--gold-bg); color: var(--gold); border: 1px solid #e5c87e;
 }
 
@@ -113,7 +113,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 .plan li[class^="k-"] .what { border-left: 3px solid var(--k); padding-left: 0.55rem; }
 .plan li[class^="k-"] .what::before {
   display: inline-block; margin-right: 0.4rem; padding: 0 0.4rem;
-  border-radius: 5px; font-size: 0.7rem; font-weight: 700; line-height: 1.5;
+  border-radius: 5px; font-size: 0.75rem; font-weight: 700; line-height: 1.5;
   vertical-align: 0.08em; white-space: nowrap;
   color: var(--k-t); background: var(--k-bg);
 }
@@ -144,7 +144,7 @@ header .meta { font-size: 0.85rem; color: var(--t2); margin-top: 0.2rem; }
 }
 .cmts .c-no {
   position: absolute; left: 0.6rem; top: 0.5rem;
-  min-width: 1rem; font-size: 0.72rem; font-weight: 700; color: var(--t2); text-align: center;
+  min-width: 1rem; font-size: 0.75rem; font-weight: 700; color: var(--t2); text-align: center;
 }
 .cmts .c-by { font-weight: 700; margin-right: 0.45rem; }
 .cmts .c-at { font-size: 0.75rem; color: var(--t2); }
@@ -195,13 +195,13 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
   font-size: 0.84rem; border-top: 4px solid;
 }
 .accom-card .who {
-  display: inline-block; font-size: 0.74rem; font-weight: 700;
+  display: inline-block; font-size: 0.75rem; font-weight: 700;
   padding: 0.12rem 0.55rem; border-radius: 10px; margin-bottom: 0.3rem;
 }
 .accom-card h5 { font-size: 0.92rem; font-weight: 900; }
 .accom-card .sub { font-size: 0.78rem; color: var(--t2); margin-bottom: 0.3rem; }
 .accom-card .hl {
-  display: inline-block; font-size: 0.72rem; padding: 0.1rem 0.45rem;
+  display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.45rem;
   border-radius: 5px; background: #f4f1ec; color: var(--t2); margin: 0 0.15rem 0.2rem 0;
 }
 .accom-card.pink { border-top-color: #e88a9c; }
@@ -241,7 +241,7 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
   -webkit-tap-highlight-color: transparent;
 }
 .trip-switch .sw-t { font-size: 0.92rem; font-weight: 700; }
-.trip-switch .sw-s { font-size: 0.74rem; color: var(--t2); }
+.trip-switch .sw-s { font-size: 0.75rem; color: var(--t2); }
 .trip-switch a.on, .trip-switch a.on .sw-s { color: var(--green); }
 .trip-switch a.on { background: var(--green-bg); border-color: var(--green); }
 @media print { .trip-switch { display: none; } }
@@ -266,8 +266,8 @@ html.tabs:not(.all-days) .day-card:not(.on) { display: none; }
   -webkit-tap-highlight-color: transparent;
 }
 .day-tab .d { display: block; font-size: 0.95rem; font-weight: 900; }
-.day-tab .w { display: block; font-size: 0.7rem; color: var(--t2); white-space: nowrap; }
-.day-tab .p { display: block; max-width: 6.5rem; margin-top: 0.1rem; font-size: 0.72rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.day-tab .w { display: block; font-size: 0.75rem; color: var(--t2); white-space: nowrap; }
+.day-tab .p { display: block; max-width: 6.5rem; margin-top: 0.1rem; font-size: 0.75rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .day-tab.c-fly { border-top-color: var(--gold); }
 .day-tab.c-tokyo { border-top-color: var(--red); }
 .day-tab.c-ski { border-top-color: var(--green); }
@@ -303,6 +303,57 @@ footer {
   text-align: center; padding: 1.5rem 1rem; color: var(--t2); font-size: 0.8rem;
   border-top: 1px solid var(--line); margin-top: 2rem;
 }
+/* ===== 各種螢幕寬度 RWD-BEGIN：兩個模板這段要一樣（測試會比對）；除了「｜」拆行，其餘只影響螢幕、不影響列印 ===== */
+.plan .sub .sl { display: block; position: relative; padding-left: 0.75em; }
+.plan .sub .sl::before {
+  content: ""; position: absolute; left: 0; top: 0.75em; width: 4px; height: 4px;
+  border-radius: 50%; background: var(--t2);
+}
+@media screen {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .what, .d-place, .accom-note { overflow-wrap: anywhere; }
+  .d-place, header h1, header .meta, header .date { text-wrap: balance; }
+  html.tabs:not(.all-days) .days > .section-h { display: none; }
+  html.tabs:not(.all-days) .days { margin-top: 0.8rem; }
+  details.more summary, .links-grid a { display: flex; align-items: center; min-height: 2.75rem; }
+  details.more summary::before { margin-right: 0.35rem; }
+  .accom-card .sub a, details.more .inner a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+}
+/* 一般手機 */
+@media screen and (max-width: 480px) {
+  header { padding: 1rem 1rem 0.8rem; }
+  /* 時間放到內容上面，文字用滿整個寬度；限分頁模式，小帥截圖（430 寬、沒有分頁）維持原樣 */
+  html.tabs .plan li[class^="k-"] { flex-direction: column; align-items: stretch; gap: 0.1rem; padding: 0.45rem 0; }
+  html.tabs .plan .when { width: auto; text-align: left; }
+  html.tabs .day-body { padding-left: 1.1rem; }
+}
+@media screen and (max-width: 400px) {
+  header h1 { font-size: 1.3rem; }
+}
+/* 平板、電腦：時間欄寬一點，06:20–06:35 不折行 */
+@media screen and (min-width: 600px) {
+  .plan .when { width: 5.4rem; white-space: nowrap; }
+}
+/* 電腦：內容放寬，日期籤平均分滿一排 */
+@media screen and (min-width: 900px) {
+  .container { max-width: 880px; }
+  .day-tab { flex: 1 1 0; min-width: 0; padding-left: 0.25rem; padding-right: 0.25rem; }
+  .day-tab .p { max-width: none; white-space: normal; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+}
+/* 手機橫放：頁首與日期籤壓矮 */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  header { padding: 0.5rem 1rem; }
+  header h1 { font-size: 1.2rem; }
+  .trip-switch { margin-top: 0.5rem; }
+  .trip-switch a { min-height: 2.75rem; padding: 0.2rem 0.4rem; flex-direction: row; align-items: center; gap: 0.5rem; }
+  .day-tabs { margin: 0.4rem -1rem; padding: 0.25rem 1rem; }
+  .day-tab { min-height: 2.5rem; padding: 0.2rem 0.55rem; }
+  .day-tab .p { display: none; }
+  .day-tab .d, .day-tab .w { display: inline; }
+  .day-tab .w { margin-left: 0.35rem; }
+  html.tabs .day-card { scroll-margin-top: 3.5rem; }
+}
+/* RWD-END */
 </style>
 </head>
 <body>
