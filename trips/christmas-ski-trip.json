@@ -402,5 +402,18 @@
       },
       "moreHtml": "      <details class=\"more\">\n        <summary>ecbo cloak 行李寄放說明</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>退房後將行李寄放在車站周邊合作店家，空手去玩</li>\n            <li><strong>費用：</strong>背包 ¥400／行李箱 ¥800（每件每日）</li>\n            <li><strong>流程：</strong>網站預約 → 到店出示 QR Code → 寄放 → 回來取件</li>\n            <li>比車站投幣置物櫃便宜，大行李也放得下</li>\n          </ul>\n          <p><a href=\"https://cloak.ecbo.io/zh-TW/jpn/city/tokyo/221\" target=\"_blank\">→ ecbo cloak 東京寄物預約</a></p>\n        </div>\n      </details>"
     }
+  ],
+  "switch": [
+    {
+      "label": "12 月 聖誕滑雪",
+      "sub": "12/24–12/29・6 天",
+      "href": "christmas-ski-trip.html",
+      "current": true
+    },
+    {
+      "label": "1 月 東京青森",
+      "sub": "1/30–2/9・11 天",
+      "href": "snow-trip-2027.html"
+    }
   ]
 }

@@ -178,12 +178,27 @@ function renderLinks(links) {
   ].join('\n');
 }
 
+// 頁首下方的行程切換鈕：連到同一組的其他行程網頁（各自一個檔，小帥寫留言互不影響）；沒有 switch 就不輸出
+const SWITCH_HREF_RE = /^[a-z0-9-]+\.html$/;
+function renderSwitch(list) {
+  if (!list?.length) return '';
+  return [
+    '<nav class="trip-switch" aria-label="切換行程">',
+    ...list.map(s => {
+      if (!SWITCH_HREF_RE.test(s.href)) throw new Error(`切換鈕的連結不合法：${s.href}`);
+      return `  <a href="${s.href}"${s.current ? ' class="on" aria-current="page"' : ''}><span class="sw-t">${esc(s.label)}</span><span class="sw-s">${esc(s.sub)}</span></a>`;
+    }),
+    '</nav>',
+  ].join('\n');
+}
+
 export function render(trip, tpl) {
   // 用函式當取代值：行程文字裡的 $& $` $' 不會被 String.replace 當成特殊替換碼
   const glance = trip.days.map(renderGlance).join('\n');
   const days = trip.days.length ? trip.days.map(renderDay).join('\n\n') : '  <p class="empty">還沒有排行程，在 LINE 群組叫小帥新增第一天吧。</p>';
   const m = trip.meta || {};
   return tpl.replace(/\r\n/g, '\n') // Windows 簽出的模板是 CRLF，統一成 LF 再產生
+    .replace('<!-- TRIP-SWITCH -->', () => renderSwitch(trip.switch))
     .replace('<!-- TRIP-GLANCE -->', () => glance)
     .replace('<!-- TRIP-DAYS -->', () => days)
     // 以下只有通用版面（_base.template.html）有；手刻版面沒有這些標記，不受影響

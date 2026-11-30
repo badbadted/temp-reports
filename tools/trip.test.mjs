@@ -239,6 +239,33 @@ test('通用版面的行程網頁也與資料一致', () => {
   assert.equal(render(snow, baseTpl), lf(readFileSync(new URL('../snow-trip-2027.html', import.meta.url), 'utf8')));
 });
 
+test('行程切換鈕：兩個模板區塊一致、只有一顆是目前這頁、連到的檔都在', () => {
+  const block = (s) => /SWITCH-BEGIN[\s\S]*?SWITCH-END/.exec(lf(s))?.[0];
+  assert.ok(block(tpl));
+  assert.equal(block(tpl), block(baseTpl));
+  for (const [name, tp] of [['christmas-ski-trip', tpl], ['snow-trip-2027', baseTpl]]) {
+    const t = JSON.parse(readFileSync(new URL(`../trips/${name}.json`, import.meta.url), 'utf8'));
+    assert.deepEqual(t.switch.filter(s => s.current).map(s => s.href), [`${name}.html`]);
+    for (const s of t.switch) readFileSync(new URL(`../${s.href}`, import.meta.url));
+    const html = render(t, tp);
+    assert.equal((html.match(/aria-current="page"/g) || []).length, 1);
+    assert.ok(html.indexOf('<nav class="trip-switch"') < html.indexOf('<div class="glance">'));
+  }
+});
+
+test('行程切換鈕：跳脫、不合法連結擋下、沒有 switch 就不輸出', () => {
+  const t = load();
+  t.switch = [{ label: '<b>x', sub: '', href: 'a.html' }];
+  assert.ok(render(t, tpl).includes('&lt;b&gt;x'));
+  for (const href of ['https://evil.example/a.html', 'javascript:1', 'a.html" onclick="x', '../a.html', undefined]) {
+    t.switch = [{ label: 'x', sub: '', href }];
+    assert.throws(() => render(t, tpl), /連結不合法/);
+  }
+  delete t.switch;
+  const html = render(t, tpl);
+  assert.ok(!html.includes('<nav class="trip-switch"') && !html.includes('TRIP-SWITCH'));
+});
+
 const AT = '2026-11-26 14:05';
 const addC = (day, text, by = '葶', at = AT) => ({ op: 'add_comment', day, text, by, at });
 

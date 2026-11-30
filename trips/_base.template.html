@@ -233,6 +233,22 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
 .info-list li { margin-bottom: 0.2rem; }
 .empty { color: var(--t2); font-size: 0.9rem; padding: 0.6rem 0; }
 
+/* ===== 行程切換 SWITCH-BEGIN：資料在頂層 switch，由 tools/trip.mjs 的 renderSwitch() 產生；兩個模板這段要一樣（測試會比對） ===== */
+.trip-switch { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.5rem; margin-top: 0.8rem; }
+.trip-switch a {
+  min-width: 0; min-height: 3.2rem; padding: 0.35rem 0.4rem;
+  display: flex; flex-direction: column; justify-content: center;
+  text-align: center; line-height: 1.3; text-decoration: none; color: var(--t1);
+  background: var(--card); border: 2px solid var(--line); border-radius: 12px;
+  -webkit-tap-highlight-color: transparent;
+}
+.trip-switch .sw-t { font-size: 0.92rem; font-weight: 700; }
+.trip-switch .sw-s { font-size: 0.74rem; color: var(--t2); }
+.trip-switch a.on, .trip-switch a.on .sw-s { color: var(--green); }
+.trip-switch a.on { background: var(--green-bg); border-color: var(--green); }
+@media print { .trip-switch { display: none; } }
+/* SWITCH-END */
+
 /* ===== 日期切換（分頁）TABS-BEGIN：由每日行程下方的 script 啟用；沒有 JS、列印、小帥截圖時維持全部直排 ===== */
 html.tabs .day-card { scroll-margin-top: 7.5rem; }
 html.tabs:not(.all-days) .glance { display: none; }
@@ -300,6 +316,7 @@ footer {
 </header>
 
 <div class="container">
+<!-- TRIP-SWITCH -->
 
 <!-- ===== 行程一覽 ===== -->
 <div class="glance">
