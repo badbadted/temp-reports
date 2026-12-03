@@ -19,8 +19,9 @@
           "sub": "JR 總武線快速直達錦糸町約 1.5 小時，¥1,410｜或天空樹穿梭巴士 T1 13:45 發、14:45 到錦糸町站南口（¥2,000／兒童 ¥1,000，要預約）｜先到京成里士滿放行李"
         },
         {
-          "when": "~12:00",
-          "text": "Sanrio 旗艦店 + Cafe 🎀"
+          "when": "下午",
+          "text": "Sanrio 旗艦店 + Cafe 🎀",
+          "sub": "11:25 落地、入境再進城，最快下午才到｜原宿竹下通店 3 樓有 Cafe，營業時間出發前查"
         },
         {
           "when": "13:05",
@@ -46,13 +47,13 @@
         "place": "飛東京・Sanrio 旗艦店",
         "note": "第一批出發（淇家先到）"
       },
-      "moreHtml": ""
+      "moreHtml": "      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>午｜不二家レストラン</strong>：成田 T1 中央棟 5F，安檢前｜8:00–20:00，有兒童餐、兒童椅｜淇家落地先吃再進城</li>\n            <li><strong>晚｜すし土風炉 錦糸町駅前プラザビル店</strong>：錦糸町站前，半藏門線 2 號出口走 2 分，7F｜週四 16:00–23:00，最大包廂 20 人｜晚班抵達的人回飯店前吃，要訂位</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     },
     {
       "id": "D2",
       "key": "d2",
       "color": "c-tokyo",
-      "date": "12/25（五）聖誕節・全員到齊",
+      "date": "12/25（五）聖誕節・晚上全員到齊",
       "place": "👘 淺草和服 → 🎄 晴空塔聖誕市集",
       "items": [
         {
@@ -123,7 +124,7 @@
         "place": "淺草和服體驗",
         "note": "晚上：晴空塔聖誕市集 🎄"
       },
-      "moreHtml": "      <details class=\"more\">\n        <summary>機場直接會合（當天抵達的人）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>9:15 從飯店出發的只有前一天到的人</li>\n            <li>搭京成 Access 特急，<strong>看月台螢幕要寫「押上」或「都營淺草線直通」</strong>；往京成上野、日暮里的不會到淺草。直通班白天約 40 分鐘一班，車程約 50 分鐘</li>\n            <li><strong>恩爸（11:25 到 T1）：</strong>直接搭到淺草站，15:00 前到和服店</li>\n            <li><strong>恩家・妞（12:20 到 T2）：</strong>出關加等車，不一定趕得上 15:00，到機場先在群組報時間，趕不上就晚點到淺草或直接去晴空塔</li>\n            <li><strong>多家（17:25 到 T2）：</strong>行李多就先回民宿放（JR 總武線快速直達錦糸町），再搭半藏門線 1 站到押上；市集 21:00 最後點餐、22:00 收攤</li>\n            <li><strong>行李當日送飯店：</strong>大和 10:30 截止、佐川不送墨田區，都用不了；JAL ABC「當日送飯店」是 14:00 前交件、22:00 前送到，但查到的截止時間有不同說法，出發前先上官網確認</li>\n            <li>淺草站大型置物櫃只有 36 格、寬 34 公分，大行李箱和推車可能放不下，只當備案</li>\n          </ul>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>交通路線與地圖</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>錦糸町 → 秋葉原：推車照站內電梯標示走電氣街口或中央改札，多台推車要預留等電梯時間｜<a href=\"https://www.google.com/maps/dir/Moxy+Tokyo+Kinshicho/Akihabara+Station/data=!4m18!4m17!1m5!1m1!19sChIJ__8_gieJGGARzsnFtCMAiDE!2m2!1d139.8135101!2d35.69354!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!2m3!6e0!7e2!8j1798190100!3e3\" target=\"_blank\" rel=\"noopener\">Google 地圖路線</a></li>\n            <li>秋葉原 → 淺草（計程車）：下午蔵前橋通、江戶通車多｜<a href=\"https://www.google.com/maps/dir/Akihabara+Station/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/data=!4m18!4m17!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!2m3!6e0!7e2!8j1798208100!3e0\" target=\"_blank\" rel=\"noopener\">計程車路線</a></li>\n            <li>秋葉原 → 淺草（電車）：JR 總武線各停往千葉方向 1 站到淺草橋，出站走 3 分鐘（推車走 JR 西口改札，都營電梯在 A1 出口）轉都營淺草線 2 站到淺草；或走到末廣町搭銀座線 5 站到淺草（電梯在 1 號出口）｜<a href=\"https://www.google.com/maps/dir/Akihabara+Station/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/data=!4m18!4m17!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!2m3!6e0!7e2!8j1798208100!3e3\" target=\"_blank\" rel=\"noopener\">電車路線</a></li>\n            <li>淺草 → 晴空塔：都營線經本所吾妻橋，押上站地下通道（B3／A2 方向）走室內到 Solamachi，搭電梯上 4 樓｜<a href=\"https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%8A%BC%E4%B8%8A%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%922,+%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94/data=!4m18!4m17!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!1m5!1m1!19sChIJ35ov0dCOGGARKvdDH7NPHX0!2m2!1d139.8107004!2d35.7100627!2m3!6e0!7e2!8j1798221600!3e3\" target=\"_blank\" rel=\"noopener\">Google 地圖路線</a></li>\n          </ul>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>400% 熊（BE@RBRICK）與寶可夢</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>秋葉原 Radio 會館 5 樓：</strong>アキバのエックス（10:00–20:00，新品／二手模型，可能有 400%）、magi（12:00 開，寶可夢單卡、舊卡）。秋葉原沒有寶可夢中心</li>\n            <li><strong>MEDICOM TOY 晴空塔店：</strong>400% 熱門款常賣完，新品有時要網路抽籤入店，現場不保證有貨，出發前看 <a href=\"https://store.medicomtoy.co.jp/pages/store/solamachi\" target=\"_blank\" rel=\"noopener\">MEDICOM 晴空塔店公告</a></li>\n            <li><strong>寶可夢中心：</strong>聖誕節人多，可能臨時發整理券限流｜<a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-skytreetown/\" target=\"_blank\" rel=\"noopener\">寶可夢中心晴空塔店</a></li>\n            <li>開店時間出發前再看官網確認</li>\n          </ul>\n        </div>\n      </details>"
+      "moreHtml": "      <details class=\"more\">\n        <summary>機場直接會合（當天抵達的人）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>9:15 從飯店出發的只有前一天到的人</li>\n            <li>搭京成 Access 特急，<strong>看月台螢幕要寫「押上」或「都營淺草線直通」</strong>；往京成上野、日暮里的不會到淺草。直通班白天約 40 分鐘一班，車程約 50 分鐘</li>\n            <li><strong>恩爸（11:25 到 T1）：</strong>直接搭到淺草站，15:00 前到和服店</li>\n            <li><strong>恩家・妞（12:20 到 T2）：</strong>出關加等車，不一定趕得上 15:00，到機場先在群組報時間，趕不上就晚點到淺草或直接去晴空塔</li>\n            <li><strong>多家（17:25 到 T2）：</strong>行李多就先回民宿放（JR 總武線快速直達錦糸町），再搭半藏門線 1 站到押上；市集 21:00 最後點餐、22:00 收攤</li>\n            <li><strong>行李當日送飯店：</strong>大和 10:30 截止、佐川不送墨田區，都用不了；JAL ABC「當日送飯店」是 14:00 前交件、22:00 前送到，但查到的截止時間有不同說法，出發前先上官網確認</li>\n            <li>淺草站大型置物櫃只有 36 格、寬 34 公分，大行李箱和推車可能放不下，只當備案</li>\n          </ul>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>交通路線與地圖</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>錦糸町 → 秋葉原：推車照站內電梯標示走電氣街口或中央改札，多台推車要預留等電梯時間｜<a href=\"https://www.google.com/maps/dir/Moxy+Tokyo+Kinshicho/Akihabara+Station/data=!4m18!4m17!1m5!1m1!19sChIJ__8_gieJGGARzsnFtCMAiDE!2m2!1d139.8135101!2d35.69354!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!2m3!6e0!7e2!8j1798190100!3e3\" target=\"_blank\" rel=\"noopener\">Google 地圖路線</a></li>\n            <li>秋葉原 → 淺草（計程車）：下午蔵前橋通、江戶通車多｜<a href=\"https://www.google.com/maps/dir/Akihabara+Station/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/data=!4m18!4m17!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!2m3!6e0!7e2!8j1798208100!3e0\" target=\"_blank\" rel=\"noopener\">計程車路線</a></li>\n            <li>秋葉原 → 淺草（電車）：JR 總武線各停往千葉方向 1 站到淺草橋，出站走 3 分鐘（推車走 JR 西口改札，都營電梯在 A1 出口）轉都營淺草線 2 站到淺草；或走到末廣町搭銀座線 5 站到淺草（電梯在 1 號出口）｜<a href=\"https://www.google.com/maps/dir/Akihabara+Station/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/data=!4m18!4m17!1m5!1m1!19sChIJqxYG-aeOGGAR1QNyQixfQI0!2m2!1d139.77441059999998!2d35.6979438!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!2m3!6e0!7e2!8j1798208100!3e3\" target=\"_blank\" rel=\"noopener\">電車路線</a></li>\n            <li>淺草 → 晴空塔：都營線經本所吾妻橋，押上站地下通道（B3／A2 方向）走室內到 Solamachi，搭電梯上 4 樓｜<a href=\"https://www.google.com/maps/dir/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%89%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%923,+%E6%B7%BA%E8%8D%89/%E6%97%A5%E6%9C%AC,+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%8A%BC%E4%B8%8A%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%E2%88%922,+%E6%9D%B1%E4%BA%AC%E6%99%B4%E7%A9%BA%E5%A1%94/data=!4m18!4m17!1m5!1m1!19sChIJL34SkMaOGGAR8M8COhoCH_Q!2m2!1d139.7971675!2d35.7098669!1m5!1m1!19sChIJ35ov0dCOGGARKvdDH7NPHX0!2m2!1d139.8107004!2d35.7100627!2m3!6e0!7e2!8j1798221600!3e3\" target=\"_blank\" rel=\"noopener\">Google 地圖路線</a></li>\n          </ul>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>400% 熊（BE@RBRICK）與寶可夢</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>秋葉原 Radio 會館 5 樓：</strong>アキバのエックス（10:00–20:00，新品／二手模型，可能有 400%）、magi（12:00 開，寶可夢單卡、舊卡）。秋葉原沒有寶可夢中心</li>\n            <li><strong>MEDICOM TOY 晴空塔店：</strong>400% 熱門款常賣完，新品有時要網路抽籤入店，現場不保證有貨，出發前看 <a href=\"https://store.medicomtoy.co.jp/pages/store/solamachi\" target=\"_blank\" rel=\"noopener\">MEDICOM 晴空塔店公告</a></li>\n            <li><strong>寶可夢中心：</strong>聖誕節人多，可能臨時發整理券限流｜<a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-skytreetown/\" target=\"_blank\" rel=\"noopener\">寶可夢中心晴空塔店</a></li>\n            <li>開店時間出發前再看官網確認</li>\n          </ul>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>午｜ポムの樹 ヨドバシAkiba</strong>：Yodobashi Akiba 餐廳樓層｜樓層與營業時間未確認，出發前查｜蛋包飯，孩子好分食，18 人要拆桌</li>\n            <li><strong>晚｜ココノハ</strong>：晴空塔 Solamachi 4F，逛市集時可進室內｜不能訂位，電話 03-5809-7162｜人多要分批</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     },
     {
       "id": "D3",
@@ -183,7 +184,7 @@
           "when": "17:41–19:00",
           "title": "越後湯澤 → 東京",
           "text": "（主力劃位班次）",
-          "sub": "上越新幹線｜提早還完裝備可在發車前免費改搭 17:16；錯過指定席就憑周遊券改搭後續班次自由席"
+          "sub": "上越新幹線｜提早還完裝備可在發車前免費改搭 17:16｜錯過指定席先到窗口改劃後續班次，不是每班都有自由席"
         },
         {
           "when": "19:10–19:25",
@@ -203,7 +204,7 @@
         {
           "when": "20:00–20:15",
           "title": "「TOKYO Night & Light」光雕秀",
-          "sub": "免費免預約｜晚間場次 19:30／20:00／20:30／21:30，每場約 15 分鐘"
+          "sub": "免費免預約｜17:30～21:30 每 30 分一場，每場約 15 分鐘，在都民廣場看｜滑雪後孩子累了就跳過"
         },
         {
           "when": "20:30–21:05",
@@ -220,7 +221,7 @@
         "place": "神樂滑雪場（請教練）",
         "note": "晚上：新宿東京都廳光雕秀"
       },
-      "moreHtml": "      <details class=\"more\">\n        <summary>神樂接駁巴士時刻表（12/26 週六適用「土・休日型」）</summary>\n        <div class=\"inner\">\n          <h4>去程：湯澤駅前 → かぐら三俣スキー場（約 18 分）</h4>\n          <ul>\n            <li>08:20 普通 → 08:38 ／ 08:40 急行 → 08:58 ／ <strong>09:10 急行 → 09:28 ★推薦</strong> ／ 09:40 普通 → 09:58</li>\n          </ul>\n          <h4>回程：かぐら三俣 → 湯澤駅前（約 21～24 分）</h4>\n          <ul>\n            <li>15:04 → 15:25 ／ 15:34 → 15:55 ／ <strong>16:34 → 16:55 ★推薦（還裝備後接 17:41 新幹線）</strong> ／ 16:59 → 17:20（還裝備會很趕）／ 17:44 → 18:05</li>\n          </ul>\n          <h4>票價</h4>\n          <ul>\n            <li>湯澤 → かぐら三俣：大人 ¥400 ／ 小學生以下 ¥200</li>\n            <li>雪板・大件行李帶上車每件加 ¥100（小孩免費）</li>\n          </ul>\n          <p class=\"warn\">⚠ 此為 25/26 雪季時刻表（2025/12/13～2026/3/22）；26/27 雪季版本出發前需再上官網確認</p>\n          <p><a href=\"https://www.princehotels.co.jp/ski/kagura/winter/access/pdf/bus_time01.pdf\" target=\"_blank\">→ 官方時刻表 PDF</a></p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>滑雪教練費用（SNOWIN 25/26 雪季）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>神樂滑雪場</strong> — 全日 5 小時 NT$15,300</li>\n            <li><strong>石打丸山</strong> — 全日 3 小時 NT$14,400 ／ 全日 5 小時 NT$18,900</li>\n          </ul>\n          <p style=\"font-size:0.8rem;color:var(--t2)\">SNOWIN 會員獨家價（9/1～季末）｜湯澤地區另有東北藏王方案：3hr NT$11,600 / 5hr NT$14,200</p>\n        </div>\n      </details>"
+      "moreHtml": "      <details class=\"more\">\n        <summary>神樂接駁巴士時刻表（12/26 週六適用「土・休日型」）</summary>\n        <div class=\"inner\">\n          <h4>去程：湯澤駅前 → かぐら三俣スキー場（約 18 分）</h4>\n          <ul>\n            <li>08:20 普通 → 08:38 ／ 08:40 急行 → 08:58 ／ <strong>09:10 急行 → 09:28 ★推薦</strong> ／ 09:40 普通 → 09:58</li>\n          </ul>\n          <h4>回程：かぐら三俣 → 湯澤駅前（約 21～24 分）</h4>\n          <ul>\n            <li>15:04 → 15:25 ／ 15:34 → 15:55 ／ <strong>16:34 → 16:55 ★推薦（還裝備後接 17:41 新幹線）</strong> ／ 16:59 → 17:20（還裝備會很趕）／ 17:44 → 18:05</li>\n          </ul>\n          <h4>票價</h4>\n          <ul>\n            <li>湯澤 → かぐら三俣：大人 ¥400 ／ 小學生以下 ¥200</li>\n            <li>雪板・大件行李帶上車每件加 ¥100（小孩免費）</li>\n          </ul>\n          <p class=\"warn\">⚠ 此為 25/26 雪季時刻表（2025/12/13～2026/3/22）；26/27 雪季版本出發前需再上官網確認</p>\n          <p><a href=\"https://www.princehotels.co.jp/ski/kagura/winter/access/pdf/bus_time01.pdf\" target=\"_blank\">→ 官方時刻表 PDF</a></p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>滑雪教練費用（SNOWIN 25/26 雪季）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>神樂滑雪場</strong> — 全日 5 小時 NT$15,300</li>\n            <li><strong>石打丸山</strong> — 全日 3 小時 NT$14,400 ／ 全日 5 小時 NT$18,900</li>\n          </ul>\n          <p style=\"font-size:0.8rem;color:var(--t2)\">SNOWIN 會員獨家價（9/1～季末）｜湯澤地區另有東北藏王方案：3hr NT$11,600 / 5hr NT$14,200</p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>早｜駅弁屋 祭</strong>：東京站 JR 改札內 GRANSTA｜05:30–22:00｜搭新幹線前各家自己買早餐便當</li>\n            <li><strong>早／回程｜CoCoLo 湯澤・ぽんしゅ館</strong>：越後湯澤站內｜營業時間未確認｜爆彈飯糰、本陣 DINING、雁舎拉麵，可買回程便當</li>\n            <li><strong>午｜レストラン かぐら</strong>：神樂纜車山頂站 1F｜不能訂位，約 ¥1,000–2,000｜上課中的午餐看教練安排</li>\n            <li><strong>晚｜すし土風炉／サイゼリヤ 錦糸町楽天地店</strong>：錦糸町站前｜土風炉週六 11:30–23:00、包廂 20 人要訂位｜薩莉亞 11:00–翌日 5:00｜滑雪後回錦糸町吃</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     },
     {
       "id": "D4",
@@ -276,7 +277,7 @@
         "place": "🛍️ 三井 Outlet 木更津・摩天輪公園",
         "note": "晚上：青之洞窟 SHIBUYA・澀谷街頭"
       },
-      "moreHtml": ""
+      "moreHtml": "      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>午｜日本橋天丼 金子半之助</strong>：三井 Outlet 木更津 1F 美食街｜營業時間看商場公告｜美食街各家自選，座位不一定相鄰</li>\n            <li><strong>晚｜菜な 渋谷マークシティ店</strong>：澀谷 Mark City 4F，直達巴士下車同棟｜週日晚餐 16:00–22:00（末點 21:00），有包廂｜要訂位，先說推車數量</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     },
     {
       "id": "D5",
@@ -304,7 +305,7 @@
         {
           "when": "09:45–10:15",
           "title": "越後湯澤站東口 → 石打丸山中央口",
-          "sub": "石打丸山免費接駁巴士約 10 分鐘（22 人帶雪具建議分批，或分批搭計程車）｜到了買纜車票／1 日券（持券玩雪樂園免費，無券 ¥1,000）；Skids Camp 這時報到"
+          "sub": "東口巴士圓環有雪場直行免費接駁，2026-27 時刻表還沒公布，出發前查（22 人帶雪具建議分批，或分批搭計程車）｜到了買纜車票／1 日券；Skids Camp 這時報到"
         },
         {
           "when": "10:15–13:00",
@@ -337,19 +338,19 @@
           "sub": "透明暖帳裡吃鬆餅、咖哩、炸物、熱飲，看雪景休息"
         },
         {
-          "when": "15:00–15:45",
+          "when": "15:00–15:30",
           "title": "The Veranda 雪上遊樂區",
           "sub": "雪上競速車、雪地滑步車、充氣滑梯（開放到 16:00）"
         },
         {
-          "when": "15:45–16:15",
+          "when": "15:30–16:00",
           "title": "搭纜車下山 → 中央口集合",
           "sub": "16:00 前回到山麓中央口"
         },
         {
-          "when": "16:15–16:40",
+          "when": "16:00–16:40",
           "title": "石打丸山中央口 → 越後湯澤站",
-          "sub": "免費接駁巴士；客滿或帶雪具不便就分批搭計程車（約 10 分鐘）"
+          "sub": "接駁巴士（時刻表出發前查）；客滿或帶雪具不便就分批搭計程車（約 10 分鐘）｜趕不上 17:41 就整批改晚班，不硬衝"
         },
         {
           "when": "16:40–17:25",
@@ -364,18 +365,18 @@
         },
         {
           "when": "19:10–19:45",
-          "title": "東京站 → 橫濱站 → 日本大通／馬車道站",
-          "sub": "站內轉 JR 上野東京線（東海道線）或橫須賀線到橫濱（周遊券，約 25–30 分鐘）→ 轉港未來線（刷西瓜卡，約 5 分鐘）"
+          "title": "東京站 → 橫濱站 → 日本大通站",
+          "sub": "站內轉 JR 上野東京線（東海道線）或橫須賀線到橫濱（周遊券，約 25–30 分鐘）→ 轉港未來線到日本大通站（刷西瓜卡，約 5 分鐘），走到大棧橋"
         },
         {
           "when": "19:50–20:45",
           "title": "橫濱 YORUNOYO 燈光藝術秀",
-          "sub": "免費入場（17:00～21:05）｜主會場在新港中央廣場／象鼻公園，每半小時有全城燈光音樂連動秀（20:00、20:30）"
+          "sub": "免費，12/4～12/30，17:00～21:05｜主觀賞點在大棧橋（國際客船碼頭）｜新港中央廣場聖誕樹的整點連動只到 12/25，這天沒有"
         },
         {
-          "when": "20:45–21:45",
+          "when": "看燈前",
           "title": "晚餐方案 A：會場旁先吃",
-          "sub": "紅磚倉庫 2 號館 1F 美食街（拉麵、蛋包飯、漢堡排，21:00 前點餐）或 3F Chano-ma（和室床墊包廂，適合帶小孩）"
+          "sub": "紅磚倉庫 2 號館 1F 美食街，各店末點多在 20:30（KUA`AINA 20:30）｜要吃就先吃再看燈，22 人要分批入座"
         },
         {
           "when": "20:45–21:45",
@@ -391,7 +392,7 @@
         "place": "石打丸山滑雪・圓頂帳篷",
         "note": "晚上：橫濱 YORUNOYO"
       },
-      "moreHtml": "      <details class=\"more\">\n        <summary>小朋友玩雪攻略＋纜車票價</summary>\n        <div class=\"inner\">\n          <h4>兩大兒童區域</h4>\n          <ul>\n            <li><strong>山麓「玩雪樂園」</strong> — 免搭纜車直達，電動魔毯代步，雪橇＋海綿遊具，適合幼童初體驗</li>\n            <li><strong>山腰「The Veranda」</strong> — 搭 Sunrise Express 包廂纜車上山（約 7 分鐘），透明圓頂暖帳＋咖啡廳＋雪上競速車＋雪地滑步車＋充氣滑梯</li>\n          </ul>\n          <h4>票價參考</h4>\n          <ul>\n            <li>大人 1 日券 ¥7,000 ／ 中小學生 ¥3,800 ／ 幼童（4 歲～未就學）¥1,500</li>\n            <li>3 歲以下免費（每 1 大人帶 1 名）</li>\n            <li>持 1 日券或纜車來回券 → 玩雪樂園<strong>免費入場</strong>；無券則 ¥1,000</li>\n            <li>The Veranda 纜車來回（Sunrise Express）：大人 ¥3,500 ／ 中小學生 ¥1,800（官網冬季窗口價；事前 WEB 購買依日期浮動）</li>\n          </ul>\n          <p><strong>兒童滑雪學校（Skids Camp）：</strong>3 歲↑可報名「玩雪方案」或全日課程含午餐，等於實質托兒，大人可放心去滑</p>\n          <p class=\"warn\">⚠ 營業 08:30～17:00 ／ 玩雪樂園 & The Veranda 10:00～16:00 ／ 可租雪靴雪衣手套，空手來也 OK</p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>圓頂帳篷費用・預約・菜單</summary>\n        <div class=\"inner\">\n          <h4>💰 費用（60 分鐘 / 棟）</h4>\n          <ul>\n            <li>大人（高中↑）¥2,400 ／ 中小學生 ¥1,000 ／ 幼童（4 歲～未就學）¥1,500 ／ 3 歲以下免費</li>\n            <li>每棟 2～8 人，1 人使用也收 2 人費用</li>\n            <li>另需纜車來回券：大人 ¥3,500 ／ 中小學生 ¥1,800</li>\n          </ul>\n          <h4>📋 預約方式</h4>\n          <ul>\n            <li>強烈建議<strong>事前網路預約</strong>（官網 / KKday / じゃらん）</li>\n            <li>有「纜車＋帳篷」套票和「含餐」方案，比分開買划算</li>\n            <li>當日有空位也可現場排，但旺季常滿</li>\n          </ul>\n          <h4>🥞 菜單精選</h4>\n          <ul>\n            <li>鬆餅：巧克力香蕉 ¥1,700 ／ 焦糖香蕉 ¥1,850 ／ 綜合莓果 ¥1,700 ／ 蘋果肉桂 ¥1,700</li>\n            <li>主餐：手撕豬肉三明治 ¥1,800 ／ 海與山鮮味咖哩 ¥1,750 ／ <strong>兒童咖哩 ¥800</strong> ／ 烤牛肉丼 ¥2,200（限量）／ 歐姆蛋牛肉燴飯 ¥1,850 ／ 鷹嘴豆馬薩拉咖哩 ¥1,800（🌱 素食）</li>\n            <li>小食：水牛城辣雞翅 ¥1,000(4pc) ／ 炸魚薯條 ¥1,300 ／ 炸薯條 ¥600 ／ 日式炸雞 ¥700 ／ 拉克萊特起司＋香腸 ¥2,500（限內用）</li>\n            <li>飲料：咖啡 ¥600 ／ 拿鐵 ¥700 ／ 熱巧克力 ¥700 ／ 皇家奶茶 ¥950 ／ 麴拉西 ¥600 ／ 檸檬特調 ¥650 ／ 果汁 ¥400 ／ 🍺 奧地利生啤 ¥1,000 ／ 角嗨 ¥850 ／ 熱紅酒 ¥850</li>\n          </ul>\n          <p><a href=\"https://ishiuchi.or.jp/winter/wp/wp-content/uploads/2025/12/2512vc_winter_a4_compressed-1.pdf\" target=\"_blank\">→ 完整菜單 PDF</a></p>\n          <p class=\"warn\">⚠ 預約時間前 60 分鐘抵達山麓 → 搭纜車 7 分鐘 → 30 分前到帳篷受付報到 → 先點餐再入帳。禁帶外食，需在旁邊咖啡廳買外帶入帳。</p>\n        </div>\n      </details>"
+      "moreHtml": "      <details class=\"more\">\n        <summary>小朋友玩雪攻略＋纜車票價</summary>\n        <div class=\"inner\">\n          <h4>兩大兒童區域</h4>\n          <ul>\n            <li><strong>山麓「玩雪樂園」</strong> — 免搭纜車直達，電動魔毯代步，雪橇＋海綿遊具，適合幼童初體驗</li>\n            <li><strong>山腰「The Veranda」</strong> — 搭 Sunrise Express 包廂纜車上山（約 7 分鐘），透明圓頂暖帳＋咖啡廳＋雪上競速車＋雪地滑步車＋充氣滑梯</li>\n          </ul>\n          <h4>票價參考</h4>\n          <ul>\n            <li>大人 1 日券 ¥7,000 ／ 中小學生 ¥3,800 ／ 幼童（4 歲～未就學）¥1,500</li>\n            <li>3 歲以下免費（每 1 大人帶 1 名）</li>\n            <li>持 1 日券或纜車來回券 → 玩雪樂園<strong>免費入場</strong>；無券則 ¥1,000</li>\n            <li>The Veranda 纜車來回（Sunrise Express）：大人 ¥3,500 ／ 中小學生 ¥1,800（官網冬季窗口價；事前 WEB 購買依日期浮動）</li>\n          </ul>\n          <p><strong>兒童滑雪學校（Skids Camp）：</strong>3 歲↑可報名「玩雪方案」或全日課程含午餐，等於實質托兒，大人可放心去滑</p>\n          <p class=\"warn\">⚠ 營業 08:30～17:00 ／ 玩雪樂園 & The Veranda 10:00～16:00 ／ 可租雪靴雪衣手套，空手來也 OK</p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>圓頂帳篷費用・預約・菜單</summary>\n        <div class=\"inner\">\n          <h4>💰 費用（60 分鐘 / 棟）</h4>\n          <ul>\n            <li>大人（高中↑）¥2,400 ／ 中小學生 ¥1,000 ／ 幼童（4 歲～未就學）¥1,500 ／ 3 歲以下免費</li>\n            <li>每棟 2～8 人，1 人使用也收 2 人費用</li>\n            <li>另需纜車來回券：大人 ¥3,500 ／ 中小學生 ¥1,800</li>\n          </ul>\n          <h4>📋 預約方式</h4>\n          <ul>\n            <li>強烈建議<strong>事前網路預約</strong>（官網 / KKday / じゃらん）</li>\n            <li>有「纜車＋帳篷」套票和「含餐」方案，比分開買划算</li>\n            <li>當日有空位也可現場排，但旺季常滿</li>\n          </ul>\n          <h4>🥞 菜單精選</h4>\n          <ul>\n            <li>鬆餅：巧克力香蕉 ¥1,700 ／ 焦糖香蕉 ¥1,850 ／ 綜合莓果 ¥1,700 ／ 蘋果肉桂 ¥1,700</li>\n            <li>主餐：手撕豬肉三明治 ¥1,800 ／ 海與山鮮味咖哩 ¥1,750 ／ <strong>兒童咖哩 ¥800</strong> ／ 烤牛肉丼 ¥2,200（限量）／ 歐姆蛋牛肉燴飯 ¥1,850 ／ 鷹嘴豆馬薩拉咖哩 ¥1,800（🌱 素食）</li>\n            <li>小食：水牛城辣雞翅 ¥1,000(4pc) ／ 炸魚薯條 ¥1,300 ／ 炸薯條 ¥600 ／ 日式炸雞 ¥700 ／ 拉克萊特起司＋香腸 ¥2,500（限內用）</li>\n            <li>飲料：咖啡 ¥600 ／ 拿鐵 ¥700 ／ 熱巧克力 ¥700 ／ 皇家奶茶 ¥950 ／ 麴拉西 ¥600 ／ 檸檬特調 ¥650 ／ 果汁 ¥400 ／ 🍺 奧地利生啤 ¥1,000 ／ 角嗨 ¥850 ／ 熱紅酒 ¥850</li>\n          </ul>\n          <p><a href=\"https://ishiuchi.or.jp/winter/wp/wp-content/uploads/2025/12/2512vc_winter_a4_compressed-1.pdf\" target=\"_blank\">→ 完整菜單 PDF</a></p>\n          <p class=\"warn\">⚠ 預約時間前 60 分鐘抵達山麓 → 搭纜車 7 分鐘 → 30 分前到帳篷受付報到 → 先點餐再入帳。禁帶外食，需在旁邊咖啡廳買外帶入帳。</p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>午茶｜ザ・ヴェランダ石打丸山（展望テラスカフェ）</strong>：石打丸山山腰，圓頂帳篷旁｜12/18 起營業，10:00–16:00（末點 15:30）｜咖哩、三明治、熱飲，帳篷內餐點在這裡買</li>\n            <li><strong>晚｜KUA`AINA 横浜赤レンガ倉庫店</strong>：紅磚倉庫 2 號館 1F｜11:00–21:00，食物末點 20:30｜漢堡快吃，22 人分批</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     },
     {
       "id": "D6",
@@ -426,9 +427,14 @@
           "sub": "走約 10 分（900 公尺），或百合海鷗號市場前 1 站到新豐洲"
         },
         {
+          "when": "入館前",
+          "title": "行李與推車放哪裡",
+          "sub": "館內置物櫃只有 23×34×37 公分，行李箱和推車放館外推車區，用附的鋼索鎖自己鎖｜行李寄 ecbo 的話，14:00 離館要先取回再到豐洲站搭 14:45 巴士"
+        },
+        {
           "when": "11:30",
           "title": "teamLab Planets Tokyo",
-          "sub": "票買 11:30-12:00 入場，14:00 離開"
+          "sub": "票買 11:30-12:00 入場，14:00 離開｜館內不能推推車、要赤腳涉水，幼童要大人牽或背"
         },
         {
           "when": "12:25",
@@ -455,7 +461,7 @@
         "place": "豐洲市場・teamLab Planets・回高雄",
         "note": "玩完從豐洲站搭 BUS 直奔機場"
       },
-      "moreHtml": "      <details class=\"more\">\n        <summary>ecbo cloak 行李寄放說明</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>退房後將行李寄放在車站周邊合作店家，空手去玩</li>\n            <li><strong>費用：</strong>背包 ¥400／行李箱 ¥800（每件每日）</li>\n            <li><strong>流程：</strong>網站預約 → 到店出示 QR Code → 寄放 → 回來取件</li>\n            <li>比車站投幣置物櫃便宜，大行李也放得下</li>\n          </ul>\n          <p><a href=\"https://cloak.ecbo.io/zh-TW/jpn/city/tokyo/221\" target=\"_blank\">→ ecbo cloak 東京寄物預約</a></p>\n        </div>\n      </details>"
+      "moreHtml": "      <details class=\"more\">\n        <summary>ecbo cloak 行李寄放說明</summary>\n        <div class=\"inner\">\n          <ul>\n            <li>退房後將行李寄放在車站周邊合作店家，空手去玩</li>\n            <li><strong>費用：</strong>背包 ¥400／行李箱 ¥800（每件每日）</li>\n            <li><strong>流程：</strong>網站預約 → 到店出示 QR Code → 寄放 → 回來取件</li>\n            <li>比車站投幣置物櫃便宜，大行李也放得下</li>\n          </ul>\n          <p><a href=\"https://cloak.ecbo.io/zh-TW/jpn/city/tokyo/221\" target=\"_blank\">→ ecbo cloak 東京寄物預約</a></p>\n        </div>\n      </details>\n      <details class=\"more\">\n        <summary>沿路餐廳（Codex 建議，未確認的有標出來）</summary>\n        <div class=\"inner\">\n          <ul>\n            <li><strong>早｜センリ軒</strong>：豐洲市場 6 街區水產仲卸棟 3F｜市場餐廳多在 5:00–15:00，12/29 營業未確認｜喫茶輕食，不吃生魚的人也能吃</li>\n            <li><strong>晚｜CAFE &amp; DINING N’s COURT</strong>：成田 T2 本館 4F，安檢前｜06:45–21:30（末點）｜日西中選擇多，吃完再過安檢</li>\n          </ul>\n          <p class=\"warn\">年末 12/24–12/29 營業時間可能異動，出發前再看各店公告；18 人以上先打電話問能不能分桌</p>\n        </div>\n      </details>"
     }
   ],
   "switch": [
