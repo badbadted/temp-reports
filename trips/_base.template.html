@@ -169,6 +169,14 @@ details.more ul { padding-left: 1.2rem; margin: 0.15rem 0; }
 details.more li { margin-bottom: 0.15rem; }
 details.more .warn { color: var(--red); font-weight: 700; font-size: 0.82rem; margin-top: 0.35rem; }
 details.more p { margin-top: 0.3rem; }
+/* 沿路餐廳：類型標籤、評分 */
+details.more ul.rest { list-style: none; padding-left: 0; }
+details.more ul.rest li { padding: 0.35rem 0; border-bottom: 1px dashed var(--s2, #e2e8f0); }
+details.more ul.rest li:last-child { border-bottom: 0; }
+.rest-type { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.05rem 0.45rem; border-radius: 999px; background: #eef2ff; color: #3730a3; margin-right: 0.35rem; vertical-align: 1px; }
+.rest-rate { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.05rem 0.45rem; border-radius: 999px; background: #fef3c7; color: #92400e; margin-left: 0.3rem; }
+.rest-rate.na { background: #f1f5f9; color: #64748b; }
+.rest-meta { display: block; font-size: 0.8rem; color: var(--t2, #64748b); margin-top: 0.1rem; }
 
 /* ===== 底部資訊區 ===== */
 .info-section { margin-top: 2rem; }
