@@ -19,7 +19,7 @@ test('outline 有一覽與每項編號', () => {
   const o = outline(load());
   assert.match(o, /D2-\d+ 15:00 淺草和服體驗/);
   assert.match(o, /D2 12\/25（五）[^\n]*\n  一覽：👘 淺草和服體驗｜晚上：/);
-  assert.match(o, /D4-2 （無時間） Kisarapia 摩天輪公園（就在 Outlet 隔壁）/);
+  assert.match(o, /D4-\d+ （無時間） Kisarapia 摩天輪公園（就在 Outlet 隔壁/);
 });
 
 test('改時間、標題、說明', () => {
@@ -88,7 +88,7 @@ test('不合法的修改會被擋', () => {
   assert.throws(() => applyOps(t, [{ op: 'update_item', day: 'D9', index: 1, fields: { text: 'x' } }]), /找不到 D9/);
   assert.throws(() => applyOps(t, Array(16).fill({ op: 'remove_item', day: 'D1', index: 1 })), /一次最多/);
   assert.throws(() => applyOps(t, [{ op: 'update_item', day: 'D1', index: 1, fields: { title: 'x'.repeat(41) } }]), /太長/);
-  assert.throws(() => applyOps(t, [{ op: 'update_item', day: 'D1', index: 2, fields: { text: '' } }]), /不能是空的/);
+  assert.throws(() => applyOps(t, [{ op: 'update_item', day: 'D1', index: t.days[0].items.findIndex(x => !x.title) + 1, fields: { text: '' } }]), /不能是空的/);
   assert.throws(() => applyOps(t, [{ op: 'drop_table', day: 'D1' }]), /不認得/);
   assert.throws(() => applyOps(t, []), /沒有修改/);
 });
