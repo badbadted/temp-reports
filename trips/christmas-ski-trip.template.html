@@ -234,6 +234,24 @@ details.big .big-inner { padding: 0 1.1rem 1rem; }
 .chip b { color: var(--red); font-weight: 700; }
 
 .links-section { margin-top: 1.5rem; }
+/* 出發前待確認・雪況天氣 */
+.todo-list { list-style: none; font-size: 0.86rem; }
+.todo-list li { padding: 0.4rem 0; border-bottom: 1px dashed var(--line); }
+.todo-list li:last-child { border-bottom: none; }
+.todo-list li::before { content: "☐ "; color: var(--gold); font-weight: 700; }
+.snow-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 0.6rem 0; }
+@media (max-width: 480px) { .snow-grid { grid-template-columns: 1fr; } }
+.snow-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 0.85rem; font-size: 0.84rem; }
+.snow-card h5 { font-size: 0.95rem; margin-bottom: 0.2rem; }
+.snow-card .st { font-weight: 700; }
+.snow-card .st.bad { color: var(--red); }
+.snow-card .st.wait { color: var(--gold); }
+.snow-card .small, .wx-note { font-size: 0.76rem; color: var(--t2); }
+.wx-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; background: var(--card); border-radius: 12px; overflow: hidden; }
+.wx-table th, .wx-table td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.wx-table th { font-size: 0.76rem; color: var(--t2); font-weight: 500; }
+.wx-table td.ic { font-size: 1.2rem; text-align: center; }
+.wx-table .na { color: var(--t2); }
 .links-grid { display: flex; flex-direction: column; gap: 0.4rem; }
 .links-grid a {
   background: var(--card); border: 1px solid var(--line); border-radius: 10px;
@@ -497,6 +515,123 @@ footer {
   show(start < 0 ? 0 : start, false);
 })();
 /* TABS-END */
+</script>
+
+<!-- ===== 出發前待確認 ===== -->
+<div class="info-section" id="todo">
+  <h2 class="section-h">✅ 出發前待確認</h2>
+  <details class="big" open>
+    <summary>📋 每家出發前對一次 <span class="hint">12/14 整理</span><span class="arrow">▼</span></summary>
+    <div class="big-inner">
+      <ul class="todo-list">
+        <li><strong>12/24 去程機票：</strong>確認已收到電子機票，班次和起飛時間跟上面一樣</li>
+        <li><strong>住宿：</strong>MOXY、晴空塔親子民宿、京成里士滿都收到訂房確認</li>
+        <li><strong>新幹線指定席：</strong>12/26、12/28 去回程都訂好（東京廣域周遊券劃位）</li>
+        <li><strong>雪具取件時段：</strong>櫻雪具預約時段要排在新幹線到站之後（12/26 約 08:10 到、12/28 約 09:05 到）</li>
+        <li><strong>雪場：</strong>神樂教練課、石打丸山教練與纜車票都預約好；神樂目前暫停營業，看下面雪況</li>
+        <li><strong>旅平險：</strong>出發前保好，記得加不便險與滑雪意外</li>
+        <li><strong>12/29 回程華航：</strong>起飛時間在華航官網再確認一次（曾有航班異動通知）</li>
+        <li><strong>12/29 機場巴士：</strong>14:45 豐洲站發，上車要出示預約憑證，人數跟預約一致</li>
+      </ul>
+    </div>
+  </details>
+</div>
+
+<!-- ===== 雪況・天氣 ===== -->
+<div class="info-section" id="snow">
+  <h2 class="section-h">❄️ 雪況・天氣</h2>
+  <div class="trans-opt" style="background:var(--red-bg)">
+    <strong style="color:var(--red)">⚠️ 神樂目前暫停營業</strong><br>
+    官方公告 12/7 起因融雪暫停營業，還沒公布重新開放日。12/26 前要再確認，沒恢復就要換雪場。
+    <span class="small">（12/14 查）</span>
+  </div>
+  <div class="snow-grid">
+    <div class="snow-card">
+      <h5>⛷️ 12/26 神樂</h5>
+      <div>狀態：<span class="st bad">暫停營業（12/7 起）</span></div>
+      <div>積雪：官方目前未公布</div>
+      <div class="small">12/14 查｜<a href="https://www.princehotels.co.jp/ski/kagura/" target="_blank">神樂官網</a>・<a href="https://niigata-kankou.or.jp/ski/10682" target="_blank">新潟觀光雪況</a></div>
+    </div>
+    <div class="snow-card">
+      <h5>🏂 12/28 石打丸山</h5>
+      <div>狀態：<span class="st wait">還沒開，預定 12/18 開幕</span></div>
+      <div>積雪：官方目前未公布</div>
+      <div class="small">12/14 查｜<a href="https://niigata-kankou.or.jp/ski/10693" target="_blank">新潟觀光雪況</a></div>
+    </div>
+  </div>
+  <p class="wx-note">雪場營業狀態要手動查，上面寫的是查詢日期；天氣預報每次打開網頁自動更新。</p>
+  <h3 style="font-size:0.95rem;margin:0.9rem 0 0.4rem">🌤️ 旅程天氣預報</h3>
+  <table class="wx-table">
+    <thead><tr><th>日期</th><th>地點</th><th></th><th>高／低溫</th><th>降水・降雪</th></tr></thead>
+    <tbody id="wx-body"><tr><td colspan="5" class="na">預報載入中…</td></tr></tbody>
+  </table>
+  <p class="wx-note" id="wx-note">預報來源 Open-Meteo，只看得到 16 天內；還沒進範圍的日子顯示「預報還沒出」。</p>
+</div>
+<script>
+/* 天氣預報：Open-Meteo（免金鑰），雪場用山麓座標 */
+(function () {
+  var places = [
+    { key: "tokyo", name: "東京（錦糸町）", lat: 35.6965, lon: 139.8145 },
+    { key: "kagura", name: "神樂（三俣）", lat: 36.857, lon: 138.757 },
+    { key: "ishiuchi", name: "石打丸山", lat: 36.987, lon: 138.818 }
+  ];
+  var days = [
+    ["2026-12-24", "12/24（四）", "tokyo"],
+    ["2026-12-25", "12/25（五）", "tokyo"],
+    ["2026-12-26", "12/26（六）", "kagura"],
+    ["2026-12-27", "12/27（日）", "tokyo"],
+    ["2026-12-28", "12/28（一）", "ishiuchi"],
+    ["2026-12-29", "12/29（二）", "tokyo"]
+  ];
+  function wx(c) {
+    if (c === 0) return ["☀️", "晴"];
+    if (c <= 2) return ["🌤️", "晴時多雲"];
+    if (c === 3) return ["☁️", "陰"];
+    if (c === 45 || c === 48) return ["🌫️", "霧"];
+    if (c >= 51 && c <= 57) return ["🌦️", "毛毛雨"];
+    if ((c >= 61 && c <= 67) || (c >= 80 && c <= 82)) return ["🌧️", "雨"];
+    if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ["🌨️", "雪"];
+    if (c >= 95) return ["⛈️", "雷雨"];
+    return ["❔", ""];
+  }
+  var body = document.getElementById("wx-body");
+  var url = "https://api.open-meteo.com/v1/forecast?latitude=" + places.map(function (p) { return p.lat; }).join(",") +
+    "&longitude=" + places.map(function (p) { return p.lon; }).join(",") +
+    "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum&timezone=Asia%2FTokyo&forecast_days=16";
+  function cell(t, cls) { var td = document.createElement("td"); td.textContent = t; if (cls) td.className = cls; return td; }
+  fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
+    var arr = Array.isArray(data) ? data : [data];
+    var byKey = {};
+    places.forEach(function (p, i) { byKey[p.key] = arr[i] && arr[i].daily; });
+    body.textContent = "";
+    days.forEach(function (d) {
+      var place = places.filter(function (p) { return p.key === d[2]; })[0];
+      var daily = byKey[d[2]];
+      var i = daily ? daily.time.indexOf(d[0]) : -1;
+      var tr = document.createElement("tr");
+      tr.appendChild(cell(d[1]));
+      tr.appendChild(cell(place.name));
+      if (i < 0) {
+        tr.appendChild(cell("", "ic"));
+        var na = cell("預報還沒出", "na"); na.colSpan = 2; tr.appendChild(na);
+      } else {
+        var w = wx(daily.weather_code[i]);
+        var ic = cell(w[0], "ic"); ic.title = w[1]; tr.appendChild(ic);
+        tr.appendChild(cell(Math.round(daily.temperature_2m_max[i]) + "° / " + Math.round(daily.temperature_2m_min[i]) + "°"));
+        var sn = daily.snowfall_sum[i], pr = daily.precipitation_sum[i];
+        tr.appendChild(cell(sn > 0 ? "雪 " + sn.toFixed(1) + " cm" : (pr > 0 ? "雨 " + pr.toFixed(1) + " mm" : "—")));
+      }
+      body.appendChild(tr);
+    });
+    var now = new Date();
+    document.getElementById("wx-note").textContent = "預報來源 Open-Meteo，" + (now.getMonth() + 1) + "/" + now.getDate() + " " +
+      String(now.getHours()).padStart(2, "0") + ":" + String(now.getMinutes()).padStart(2, "0") +
+      " 更新；只看得到 16 天內，還沒進範圍的日子顯示「預報還沒出」。";
+  }).catch(function () {
+    body.textContent = "";
+    var tr = document.createElement("tr"); var td = cell("預報暫時抓不到，等一下重新整理再看", "na"); td.colSpan = 5; tr.appendChild(td); body.appendChild(tr);
+  });
+})();
 </script>
 
 <!-- ===== 住宿・交通・成員 ===== -->
